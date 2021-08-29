@@ -6,4 +6,4 @@ Welcome to the MIDI2_CPP wiki!
   * [Property Exchange](pe) M2_ENABLE_PE Methods - Handle Property Exchange
   * [Profile Configuration](profile) M2_ENABLE_PROFILE Methods - Handle Profile Configuration
   * [JR Timestamps](jr) M2_ENABLE_JR Methods - Handle JR Timestamps
-* [umpCreate](Generate UMP Messages)
+* [Generate UMP Messages](umpCreate)

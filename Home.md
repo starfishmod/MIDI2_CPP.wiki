@@ -8,5 +8,5 @@ Welcome to the MIDI2_CPP wiki!
     * [Profile Configuration](profile) M2_ENABLE_PROFILE Methods - Handle Profile Configuration
     * [JR Timestamps](jr) M2_ENABLE_JR Methods - Handle JR Timestamps
   * Universal SysEx
-    * [Device ID] 
+    * [Device ID](device-id)
 * [Generate UMP Messages](umpCreate)

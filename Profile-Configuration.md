@@ -1,6 +1,3 @@
-
-
----
 # midi2Processor M2_ENABLE_PROFILE Methods
 This enable processing of MIDI-CI Profiles. These methods are available if ```#define M2_ENABLE_PROFILE``` is set.
 

@@ -6,7 +6,7 @@ Welcome to the MIDI2_CPP wiki!
   * MIDI-CI
     * [Property Exchange](Property-Exchange) M2_ENABLE_PE Methods - Handle Property Exchange
     * [Profile Configuration](Profile-Configuration) M2_ENABLE_PROFILE Methods - Handle Profile Configuration
-    * [JR Timestamps](jr) M2_ENABLE_JR Methods - Handle JR Timestamps
+    * [JR Timestamps](Jitter-Reduction) M2_ENABLE_JR Methods - Handle JR Timestamps
   * Universal SysEx
     * [Device ID](device-id) M2_ENABLE_IDREQ Methods
 * [Generate UMP Messages](umpCreate)

@@ -9,4 +9,4 @@ Welcome to the MIDI2_CPP wiki!
     * [JR Timestamps](Jitter-Reduction) M2_ENABLE_JR Methods - Handle JR Timestamps
   * Universal SysEx
     * [Device ID](device-id) M2_ENABLE_IDREQ Methods
-* [Generate UMP Messages](umpCreate)
+* [Generate UMP Messages](UMP-Message-Create)

@@ -1,5 +1,5 @@
 # midi2Processor M2_ENABLE_PROFILE Methods
-This enable processing of MIDI-CI Profiles. These methods are available if ```#define M2_ENABLE_PROFILE``` is set.
+This enable processing of MIDI-CI Profiles. These methods are available if ```#define M2_DISABLE_PROFILE``` is not set.
 
 ## void sendProfileListRequest(uint8_t group, uint32_t remoteMuid, uint8_t ciVer, uint8_t destination)
 Send a Request to get list of Profiles. use a destination of 0x7F to get all Profiles across all channels.

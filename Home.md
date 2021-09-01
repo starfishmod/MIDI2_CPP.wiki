@@ -8,6 +8,6 @@ Welcome to the MIDI2_CPP wiki!
     * [Profile Configuration](Profile-Configuration)  
     * [JR Timestamps](Jitter-Reduction) 
   * Universal SysEx
-    * [Device ID](device-id) 
+    * [Device ID](Device-ID) 
 * [Generate UMP Messages](UMP-Message-Create)
 * [Compile Options](Compile-Options) - Reduce compile size by removing the parts that are not used.

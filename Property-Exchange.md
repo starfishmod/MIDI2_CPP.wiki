@@ -1,5 +1,5 @@
 # midi2Processor M2_ENABLE_PE Methods
-This enable processing of MIDI-CI Property Exchange. These methods are available if ```#define M2_ENABLE_PE``` is set.
+This enable processing of MIDI-CI Property Exchange. These methods are available if ```#define M2_DISABLE_PE``` is not set.
 
 Property Exchange requires a bit more memory than other parts of MIDI-CI. Enabling this will increase memory requirements.
 

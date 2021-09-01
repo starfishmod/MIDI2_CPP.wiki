@@ -1,5 +1,6 @@
 # midi2Processor M2_ENABLE_IDREQ Methods
-These are available if ```#define M2_ENABLE_IDREQ``` is set. 
+These are available if ```#define M2_DISABLE_IDREQ``` is not set. 
+
 If a Device ID Request is received the class will automatically send a reply based on the DeviceId, Model, Famil and Version information provided.
 
 ## void sendIdentityRequest (uint8_t group)

@@ -10,3 +10,4 @@ Welcome to the MIDI2_CPP wiki!
   * Universal SysEx
     * [Device ID](device-id) 
 * [Generate UMP Messages](UMP-Message-Create)
+* [Compile Options](Compile-Options) - Reduce compile size by removing the parts that are not used.

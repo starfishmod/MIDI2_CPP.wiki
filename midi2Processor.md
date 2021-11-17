@@ -30,7 +30,7 @@ void midiOff(uint8_t group, uint8_t channel, uint8_t noteNumber, uint16_t veloci
   Serial.print(" Velocity:"); Serial.println(velocity);
 }
 
-midi2Processor MIDI2 (0,2,2);
+midi2Processor MIDI2 (0);
 MIDI2.setNoteOff(midiOff);
 ```
 
@@ -102,7 +102,7 @@ void rawSysex(uint8_t group, uint8_t *sysex ,uint16_t length, uint8_t state){
   }
 }
 
-midi2Processor MIDI2 (0,2,2);
+midi2Processor MIDI2 (0);
 MIDI2.setRawSysEx(rawSysex);
 ```
 

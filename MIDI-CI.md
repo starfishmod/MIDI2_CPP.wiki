@@ -36,5 +36,5 @@ Process Incoming Discovery Request Device details. A response should be sent in 
 #### inline void setRecvNAK(void (\*fptr)(uint8_t group, MIDICI ciDetails))
 #### inline void setRecvInvalidateMUID(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint32_t terminateMuid))
 
-### inline void setRecvUnknownMIDICI(void (*fptr)(uint8_t group, umpSysex7Internal * syExMess, MIDICI ciDetails, uint8_t s7Byte))
+#### inline void setRecvUnknownMIDICI(void (*fptr)(uint8_t group, umpSysex7Internal * syExMess, MIDICI ciDetails, uint8_t s7Byte))
 Used when testing new MIDI-CI messages.

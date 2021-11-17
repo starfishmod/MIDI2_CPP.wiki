@@ -11,7 +11,8 @@ struct MIDICI{
 };
 ```
 
-### Only ever passed when using ```setRecvUnknownMIDICI```
+#### umpSysex7Internal 
+Only ever passed when using ```setRecvUnknownMIDICI```
 ```c++
 struct umpSysex7Internal {
     uint8_t realtime = 0;

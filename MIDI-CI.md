@@ -2,17 +2,13 @@
 
 [midi2Processor](midi2Processor) handles MIDI-CI messages and tries to abstract some of the complexity in creating and processing messages. It does not attempt to solve the logic and handling of that data. It is up to the application to send responses to queries from an Initiator.
 
-#### void sendDiscoveryRequest(uint8_t group, uint32_t srcMUID, uint8_t* sysexId, uint8_t* famId,
-                              uint8_t* modelId, uint8_t* ver,
-                              uint8_t ciSupport, uint16_t sysExMax)
+#### void sendDiscoveryRequest(uint8_t group, uint32_t srcMUID, uint8_t* sysexId, uint8_t* famId, uint8_t* modelId, uint8_t* ver, uint8_t ciSupport, uint16_t sysExMax)
 
 This will generate the SysEx data that is then set to the function provided by ```setRawSysEx```, which is then sent based on how the applications wishes to send out data.
 
 Please note the ```sysExId``` field is a 3 byte field as defined by the MIDI-CI Documentation. SysEx Id's are provided by the MIDI Association and permission must be obtained before using a SysEx Id. You are able to use the Research Id for testing purposes ```uint8_t sysexId[3]  =  {0x7D , 0, 0};```
 
-#### void sendDiscoveryReply(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t* sysexId, uint8_t* famId,
-                              uint8_t* modelId, uint8_t* ver,
-                              uint8_t ciSupport, uint16_t sysExMax)
+#### void sendDiscoveryReply(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t* sysexId, uint8_t* famId, uint8_t* modelId, uint8_t* ver, uint8_t ciSupport, uint16_t sysExMax)
 #### void sendNAK(uint8_t group, uint32_t srcMUID, uint32_t destMuid)
 
 This will generate the SysEx data that is then set to the function provided by ```setRawSysEx```, which is then sent based on how the applications wishes to send out data.

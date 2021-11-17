@@ -3,6 +3,7 @@ Welcome to the MIDI2_CPP wiki!
 **Documentation**
 * [midiBsToUMP](midiBsToUMP) MIDI 1.0 Bytestream to UMP Packets
 * [midi2Processor](midi2Processor) Process UMP packets and handle MIDI-CI/SysEx
+  * [structs](structs)
   * [MIDI-CI](MIDI-CI)
     * [Property Exchange](Property-Exchange) 
     * [Profile Configuration](Profile-Configuration)  

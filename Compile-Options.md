@@ -4,6 +4,9 @@ When running on low end embedded hardware it is often useful to remove code that
 
 Add these compiler flags to reduce the compile and memory size. In Arduino this will need to be done using the compiler.cpp.extra_flags property.
 
+#### UMPGROUPS
+Defaults to 16. If you are running a MIDI 1.0 Device this should be set to 1, as only one UMP group is in use.
+
 #### M2_DISABLE_PE
 Disable all Property Exchange functionality - also reduces the memory footprint. Property Exchange is one of the heavier (and one of the most powerful) parts of MIDI-CI and should be disabled if your MIDI 2.0 Device does not intended to use this feature.
 

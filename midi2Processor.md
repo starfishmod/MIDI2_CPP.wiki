@@ -106,3 +106,5 @@ midi2Processor MIDI2 (0);
 MIDI2.setRawSysEx(rawSysex);
 ```
 
+### inline void setRecvUnknownSysEx(void (*fptr)(uint8_t group, umpSysex7Internal * syExMess, uint8_t s7Byte))
+Handle Manufacturer Defined SysEx. Note that this does not pass handle Universal SysEx Messages.

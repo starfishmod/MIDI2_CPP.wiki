@@ -7,6 +7,7 @@ Welcome to the MIDI2_CPP wiki!
   * [MIDI-CI](MIDI-CI)
     * [Property Exchange](Property-Exchange) 
     * [Profile Configuration](Profile-Configuration)  
+    * [Protocol Negotiation](Protocol-Negotiation) 
     * [JR Timestamps](Jitter-Reduction) 
   * [Universal SysEx](Universal-SysEx)
     * [Device ID](Device-ID) 

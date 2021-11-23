@@ -62,6 +62,9 @@ This will generate the SysEx data that is then set to the function provided by `
 
 This will generate the SysEx data that is then set to the function provided by ```setRawSysEx```, which is then sent based on how the applications wishes to send out data.
 
+### void sendProfileSpecificData(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t destination, uint8_t\* profile, uint16_t datalen, uint8_t\*  data);
+
+
 ### inline void setRecvProfileInquiry(void (*fptr)(uint8_t group, MIDICI ciDetails))
 ```sendProfileListResponse``` should be used in Response to this Message.
 
@@ -69,3 +72,4 @@ This will generate the SysEx data that is then set to the function provided by `
 ### inline void setRecvProfileDisabled(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint8_t destination, uint8_t\* profile))
 ### inline void setRecvProfileOn(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint8_t destination, uint8_t\* profile))
 ### inline void setRecvProfileOff(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint8_t destination, uint8_t\* profile))
+### inline void setRecvProfileDetails(void (*fptr)(uint8_t group, MIDICI ciDetails, uint8_t\* profile, uint16_t datalen, uint8_t\* data, uint16_t part, bool lastByteOfSet))

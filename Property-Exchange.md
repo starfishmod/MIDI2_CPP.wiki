@@ -20,16 +20,19 @@ This will generate the SysEx data that is then set to the function provided by `
 #### void sendPEGetReplyStreamContinue(uint8_t group, uint16_t partialLength, uint8_t* part, bool last);
 
 
-
 #### void sendPESet(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t requestId, uint16_t headerLen, uint8_t\* header, uint16_t numberOfChunks, uint16_t numberOfThisChunk, uint16_t bodyLength , uint8_t\* body);
 
 #### void sendPESub(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t requestId, uint16_t headerLen, uint8_t\* header, uint16_t numberOfChunks, uint16_t numberOfThisChunk, uint16_t bodyLength , uint8_t\* body);
 
-#### inline void setPECapabilities(void (*fptr)(uint8_t group, MIDICI ciDetails, uint8_t numSimulRequests))
-#### inline void setPECapabilitiesReply(void (*fptr)(uint8_t group, MIDICI ciDetails, uint8_t numSimulRequests))
-#### inline void setRecvPEGetInquiry(void (*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
-#### inline void setRecvPESetReply(void (*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
-#### inline void setRecvPESubReply(void (*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
-#### inline void setRecvPESetInquiry(void (*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails, uint16_t bodyLen, uint8_t*  body, bool lastByteOfSet))
-#### inline void setRecvPESubInquiry(void (*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails, uint16_t bodyLen, uint8_t*  body, bool lastByteOfSet))
+#### void sendPENotify(uint8_t group, uint32_t srcMUID, uint32_t destMuid, uint8_t requestId, uint16_t headerLen, uint8_t\* header);
+
+#### inline void setPECapabilities(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint8_t numSimulRequests))
+#### inline void setPECapabilitiesReply(void (\*fptr)(uint8_t group, MIDICI ciDetails, uint8_t numSimulRequests))
+#### inline void setRecvPEGetInquiry(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
+#### inline void setRecvPESetReply(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
+#### inline void setRecvPESubReply(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
+#### inline void setRecvPESetInquiry(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails, uint16_t bodyLen, uint8_t\*  body, bool lastByteOfSet))
+#### inline void setRecvPESubInquiry(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails, uint16_t bodyLen, uint8_t\*  body, bool lastByteOfSet))
+#### inline void setRecvPENotify(void (\*fptr)(uint8_t group, MIDICI ciDetails,  peHeader requestDetails))
+
     
